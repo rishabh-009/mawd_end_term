@@ -1,0 +1,28 @@
+1. Output > 
+
+City      Students   Average marks
+Pali      2          90.0
+Udaipur   1          67.0
+Jaipur    2          54.0
+Jodhpur   1          45.0
+
+2. [("Rahul", "Jodhpur"), ("Karan", "Jaipur"), ("Meera", "Udaipur")]
+
+
+If we use SQL queries that use joining strings, the user can change the entire query based on the choice. Sometimes it may also return always true when the quotes are incorrectly placed because of typos. The "?" placeholder takes the input as data not query.
+
+3.  ["Sneha"]
+
+4. It will give a 422: Unprocessable Entity because the marks are out of range
+
+5.
+A student whose details are available will get the normal page of base.html and the unavaible ones will get not found with HTTP 404. detail.html extends base.html and shows course, city and Pass when marks are at least 33, otherwise Fail. base.html links to the static style.css file using a stylesheet link and Jinja's url_for.
+
+6. Two reasons for storing salted hashes:
+1) A breach of database does not directly expose the original passwords because repeated calculations make password guessing slower.
+2) Random salts produce different hashes for identical passwords
+
+
+7. 401 means authentication is missing or invalid and 403 means an authenticated user lacks permission (unauthorised)
+
+8. Add FastAPI's CORSMiddleware to allow the frontend's origin to make GET requests to the API. 

@@ -1,0 +1,22 @@
+A1. B
+A2. C
+A3. B
+A4. C 
+A5. B
+A6. C
+A7. D
+A8. C
+A9. D
+A10. B
+A11. B
+A12. B
+A13. B
+A14. C
+A15. C
+A16. C
+A17. B
+A18. B
+A19. B
+A20. B
+
+

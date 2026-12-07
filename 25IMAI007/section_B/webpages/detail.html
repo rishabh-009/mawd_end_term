@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}{{ student.name }}{% endblock %}
+
+{% block content %}
+    <h1>{{ student.name }}</h1>
+    <p>Course: {{ student.course }}</p>
+    <p>City: {{ student.city }}</p>
+    <p>Marks: {{ student.marks }}</p>
+    {% if student.marks >= 33 %}
+        <p>Result: Pass</p>
+    {% else %}
+        <p>Result: Fail</p>
+    {% endif %}
+{% endblock %}

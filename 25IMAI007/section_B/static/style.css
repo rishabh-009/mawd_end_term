@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+}
+
+button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+li {
+    margin: 8px 0;
+}
